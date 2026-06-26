@@ -10,7 +10,7 @@ export const getHtmlPage = (req,res)=>{
 export function postProduct(req,res){
   const {productName} = req.body;
   product.push(productName);
-  res.redirect("/product");
+  // res.redirect("/product");
 };
 
 export function getProduct(req,res){
